@@ -20,12 +20,11 @@
 
 ```python
 class AdnanKhan:
-    role        = "AI / ML Engineer"
-    focus       = ["RAG systems", "AI agents", "LLM evaluation", "voice AI"]
-    building    = "assistants that cite their sources and say 'I don't know' when they should"
-    exploring   = ["LangGraph deep agents", "MCP & A2A", "LLMOps"]
-    background  = "full stack web developer → now all-in on AI / ML"
-    ask_me_about = ["hybrid retrieval", "reranking", "agent workflows", "n8n automation"]
+    role       = "AI / ML Engineer"
+    focus      = ["RAG", "AI agents", "LLM evals", "voice AI"]
+    building   = "assistants that cite their sources"
+    exploring  = ["deep agents", "MCP", "A2A", "LLMOps"]
+    background = "full stack dev  →  all-in on AI / ML"
 ```
 
 I started out building web apps and APIs. These days I build AI systems end to end: data prep, retrieval, the model layer, evaluation, and a deployment that doesn't fall over. The full-stack background is why my AI projects ship with a real frontend, tests and CI instead of stopping at a notebook.
@@ -34,29 +33,22 @@ I started out building web apps and APIs. These days I build AI systems end to e
 
 ## ⭐ Featured project · SecurityDocs AI
 
-<table>
-<tr>
-<td width="55%" valign="top">
 <a href="https://github.com/adnan855570/securitydocs-ai">
   <img src="https://github.com/adnan855570/securitydocs-ai/raw/main/docs/screenshots/grounded-answer.webp" alt="SecurityDocs AI answering a question about control IR-4 with inline citations" width="100%" />
 </a>
-</td>
-<td width="45%" valign="top">
 
 **Ask about NIST and CISA cybersecurity standards. Get an answer built only from the source documents, with the page it came from.**
 
-- 🔎 Hybrid retrieval: dense search + BM25, fused with Reciprocal Rank Fusion
-- 🎯 Cross-encoder reranking (top 20 → 5 passages)
-- 📎 Page-level citations, checked after generation
-- 🙅 Says "not established" instead of inventing a requirement
-- 🔐 Quotas in Redis, hardened containers, documented security review
+- 🔎 **Hybrid retrieval:** dense search + BM25, fused with Reciprocal Rank Fusion
+- 🎯 **Cross-encoder reranking:** top 20 candidates narrowed to the best 5 passages
+- 📎 **Page-level citations** that are checked after generation
+- 🙅 **Abstains** with "not established" instead of inventing a requirement
+- 🔐 **Hardened:** per-visitor quotas in Redis, locked-down containers, documented security review
 
-<a href="https://securitydocs-frontend.onrender.com/"><img src="https://img.shields.io/badge/▶_Live_demo-8B5CF6?style=for-the-badge" alt="Live demo" /></a>
-<a href="https://github.com/adnan855570/securitydocs-ai"><img src="https://img.shields.io/badge/Source-0D1224?style=for-the-badge&logo=github&logoColor=white" alt="Source code" /></a>
-
-</td>
-</tr>
-</table>
+<p>
+  <a href="https://securitydocs-frontend.onrender.com/"><img src="https://img.shields.io/badge/▶_Try_the_live_demo-8B5CF6?style=for-the-badge" alt="Live demo" /></a>
+  <a href="https://github.com/adnan855570/securitydocs-ai"><img src="https://img.shields.io/badge/View_source-0D1224?style=for-the-badge&logo=github&logoColor=white" alt="Source code" /></a>
+</p>
 
 <img src="assets/securitydocs-metrics.svg" width="100%" alt="Retrieval experiments: Hit Rate@1 from 0.32 to 0.76, MRR@10 from 0.461 to 0.814" />
 
