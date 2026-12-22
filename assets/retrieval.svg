@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="348" viewBox="0 0 1200 348" role="img" aria-labelledby="title desc">
+  <title id="title">How often did a relevant passage rank first?</title>
+  <desc id="desc">Of 25 questions, a relevant passage ranked first for 8 with dense retrieval, 9 with text cleanup, 12 with structured chunks, 14 with hybrid search and 19 with reranking.</desc>
+  <defs>
+    <pattern id="unit" width="24" height="40" patternUnits="userSpaceOnUse">
+      <rect width="18" height="28" rx="4" fill="white"/>
+    </pattern>
+    <mask id="row" maskUnits="userSpaceOnUse" x="0" y="0" width="600" height="28">
+      <rect width="600" height="28" fill="url(#unit)"/>
+    </mask>
+  </defs>
+  <rect width="1200" height="348" rx="20" fill="#10131f"/>
+  <g font-family="Arial,Helvetica,sans-serif">
+    <text x="44" y="59" font-size="33" font-weight="bold" fill="#faf8f4">Relevant passage ranked first</text>
+    <text x="1154" y="57" text-anchor="end" font-family="Consolas,monospace" font-size="22" letter-spacing="2" fill="#ffb889">HIT RATE @ 1</text>
+    <path d="M45 84H1155" stroke="#353749" stroke-width="2"/>
+    <g transform="translate(0 105)" font-size="26" fill="#e0dfef">
+      <text x="44" y="23">Dense search</text>
+      <g transform="translate(391 0)" mask="url(#row)">
+        <rect width="600" height="28" fill="#2b2e41"/>
+        <rect width="192" height="28" fill="#9281da"/>
+      </g>
+      <text x="1154" y="23" text-anchor="end" font-family="Consolas,monospace">8 / 25</text>
+    </g>
+    <g transform="translate(0 151)" font-size="26" fill="#e0dfef">
+      <text x="44" y="23">Cleaned text</text>
+      <g transform="translate(391 0)" mask="url(#row)">
+        <rect width="600" height="28" fill="#2b2e41"/>
+        <rect width="216" height="28" fill="#a193f4"/>
+      </g>
+      <text x="1154" y="23" text-anchor="end" font-family="Consolas,monospace">9 / 25</text>
+    </g>
+    <g transform="translate(0 197)" font-size="26" fill="#e0dfef">
+      <text x="44" y="23">Structured chunks</text>
+      <g transform="translate(391 0)" mask="url(#row)">
+        <rect width="600" height="28" fill="#2b2e41"/>
+        <rect width="288" height="28" fill="#b3a7ff"/>
+      </g>
+      <text x="1154" y="23" text-anchor="end" font-family="Consolas,monospace">12 / 25</text>
+    </g>
+    <g transform="translate(0 243)" font-size="26" fill="#e0dfef">
+      <text x="44" y="23">Hybrid search</text>
+      <g transform="translate(391 0)" mask="url(#row)">
+        <rect width="600" height="28" fill="#2b2e41"/>
+        <rect width="336" height="28" fill="#c4baff"/>
+      </g>
+      <text x="1154" y="23" text-anchor="end" font-family="Consolas,monospace">14 / 25</text>
+    </g>
+    <g transform="translate(0 289)" font-size="26" fill="#ffab7c" font-weight="bold">
+      <text x="44" y="23">Cross-encoder reranking</text>
+      <g transform="translate(391 0)" mask="url(#row)">
+        <rect width="600" height="28" fill="#2b2e41"/>
+        <rect width="456" height="28" fill="#ffab7c"/>
+      </g>
+      <text x="1154" y="23" text-anchor="end" font-family="Consolas,monospace">19 / 25</text>
+    </g>
+  </g>
+</svg>
