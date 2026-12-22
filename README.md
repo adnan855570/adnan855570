@@ -1,267 +1,214 @@
 <div align="center">
 
-<!-- HERO BANNER -->
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,30:1a0a2e,60:0a1628,100:051020&height=220&section=header&text=Adnan%20Khan&fontSize=65&fontColor=ffffff&fontAlignY=38&desc=AI%20Engineer%20%7C%20Full%20Stack%20Dev%20%7C%20Mobile%20Apps%20%7C%20Cloud%20Builder&descAlignY=60&descColor=a5b4fc&animation=fadeIn" />
+<img src="assets/header.svg" width="100%" alt="Adnan Khan — AI / ML Engineer" />
 
-<!-- TYPING ANIMATION -->
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=20&pause=1200&color=6366F1&center=true&vCenter=true&width=750&lines=Building+intelligent+systems+that+actually+work+%F0%9F%A4%96;LLMs+%C2%B7+RAG+%C2%B7+Agents+%C2%B7+Computer+Vision+%C2%B7+NLP;React+Native+Mobile+Apps+%2B+Full+Stack+Web+Dev;Cloud+Native+ML+%7C+AWS+%7C+GCP+%7C+Docker;Turning+ideas+into+production-ready+AI+apps." alt="Typing SVG" />
+<a href="https://github.com/adnan855570">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=3200&pause=900&color=A78BFA&center=true&vCenter=true&width=720&lines=RAG+that+answers+with+real+citations;AI+agents+with+LangGraph%2C+MCP+%26+A2A;Voice+AI%3A+speech+%E2%86%92+LLM+%E2%86%92+speech;Measured+with+evals%2C+not+vibes" alt="What I build" />
+</a>
+
+<p>
+  <a href="mailto:adnan855570@gmail.com"><img src="https://img.shields.io/badge/Email-adnan855570%40gmail.com-8B5CF6?style=for-the-badge&logo=gmail&logoColor=white&labelColor=0D1224" alt="Email" /></a>
+  <a href="https://twitter.com/adnan855570"><img src="https://img.shields.io/badge/X-%40adnan855570-22D3EE?style=for-the-badge&logo=x&logoColor=white&labelColor=0D1224" alt="X / Twitter" /></a>
+  <img src="https://img.shields.io/badge/Open_to-AI%2FML_work-34D399?style=for-the-badge&labelColor=0D1224" alt="Open to AI/ML work" />
+</p>
+
+</div>
 
 <br/>
 
-<!-- SPECIALTY BADGES -->
-![](https://img.shields.io/badge/Machine_Learning-6366f1?style=for-the-badge&logoColor=white)
-![](https://img.shields.io/badge/Deep_Learning-7c3aed?style=for-the-badge&logoColor=white)
-![](https://img.shields.io/badge/LLMs_%26_Agents-06b6d4?style=for-the-badge&logoColor=white)
-![](https://img.shields.io/badge/Computer_Vision-0369a1?style=for-the-badge&logoColor=white)
-![](https://img.shields.io/badge/NLP-4f46e5?style=for-the-badge&logoColor=white)
-![](https://img.shields.io/badge/RAG_Pipelines-0284c7?style=for-the-badge&logoColor=white)
-![](https://img.shields.io/badge/React_Native-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![](https://img.shields.io/badge/Full_Stack_Web-10b981?style=for-the-badge&logoColor=white)
-![](https://img.shields.io/badge/AWS_%26_GCP-f97316?style=for-the-badge&logoColor=white)
+## 👋 About me
 
-<br/><br/>
+```python
+class AdnanKhan:
+    role        = "AI / ML Engineer"
+    focus       = ["RAG systems", "AI agents", "LLM evaluation", "voice AI"]
+    building    = "assistants that cite their sources and say 'I don't know' when they should"
+    exploring   = ["LangGraph deep agents", "MCP & A2A", "LLMOps"]
+    background  = "full stack web developer → now all-in on AI / ML"
+    ask_me_about = ["hybrid retrieval", "reranking", "agent workflows", "n8n automation"]
+```
 
-[![Email](https://img.shields.io/badge/adnan855570%40gmail.com-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:adnan855570@gmail.com)
-[![Twitter](https://img.shields.io/badge/%40adnan855570-1DA1F2?style=flat-square&logo=twitter&logoColor=white)](https://twitter.com/adnan855570)
-[![GitHub](https://img.shields.io/badge/adnan855570-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/adnan855570)
-![Profile Views](https://komarev.com/ghpvc/?username=adnan855570&color=6366f1&style=flat-square&label=Profile+Views)
+I started out building web apps and APIs. These days I build AI systems end to end: data prep, retrieval, the model layer, evaluation, and a deployment that doesn't fall over. The full-stack background is why my AI projects ship with a real frontend, tests and CI instead of stopping at a notebook.
+
+<br/>
+
+## ⭐ Featured project · SecurityDocs AI
+
+<table>
+<tr>
+<td width="55%" valign="top">
+<a href="https://github.com/adnan855570/securitydocs-ai">
+  <img src="https://github.com/adnan855570/securitydocs-ai/raw/main/docs/screenshots/grounded-answer.webp" alt="SecurityDocs AI answering a question about control IR-4 with inline citations" width="100%" />
+</a>
+</td>
+<td width="45%" valign="top">
+
+**Ask about NIST and CISA cybersecurity standards. Get an answer built only from the source documents, with the page it came from.**
+
+- 🔎 Hybrid retrieval: dense search + BM25, fused with Reciprocal Rank Fusion
+- 🎯 Cross-encoder reranking (top 20 → 5 passages)
+- 📎 Page-level citations, checked after generation
+- 🙅 Says "not established" instead of inventing a requirement
+- 🔐 Quotas in Redis, hardened containers, documented security review
+
+<a href="https://securitydocs-frontend.onrender.com/"><img src="https://img.shields.io/badge/▶_Live_demo-8B5CF6?style=for-the-badge" alt="Live demo" /></a>
+<a href="https://github.com/adnan855570/securitydocs-ai"><img src="https://img.shields.io/badge/Source-0D1224?style=for-the-badge&logo=github&logoColor=white" alt="Source code" /></a>
+
+</td>
+</tr>
+</table>
+
+<img src="assets/securitydocs-metrics.svg" width="100%" alt="Retrieval experiments: Hit Rate@1 from 0.32 to 0.76, MRR@10 from 0.461 to 0.814" />
+
+<div align="center">
+
+| ✅ Correct answers | 📄 Statements backed by evidence | 🚫 Unanswerable questions declined | ⚡ Retrieval latency (median) |
+|:---:|:---:|:---:|:---:|
+| **20 / 25** | **96.5 %** | **5 / 5** | **8.1 s → 2.2 s** |
+
+<sub>Python · FastAPI · Next.js · Pinecone · Redis · OpenRouter · Docker · GitHub Actions — full evaluation reports in the repo.</sub>
 
 </div>
 
----
+<br/>
 
-## `01 //` 🧠 What I Build
+## 🧠 More AI projects
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-### 🤖 AI & LLM Systems
-> Production-ready LLM apps, autonomous agents, RAG pipelines & fine-tuned models that go beyond demos.
+### 🧭 [AI Engineering with LangChain](https://github.com/adnan855570/Langchain)
+An 18-phase, hands-on curriculum from LangChain basics to production agent systems: LangGraph, Deep Agents, RAG, MCP, A2A, context engineering, LangSmith evaluation and LLMOps, with real model calls through OpenRouter.
+
+`LangChain` `LangGraph` `MCP` `A2A` `LangSmith`
+
+</td>
+<td width="50%" valign="top">
+
+### 🎙️ [Meeting & Lecture Transcriber](https://github.com/adnan855570/Meeting-Lecture-Transcriber)
+Turns lecture or meeting audio into a transcript, cleaned notes, summaries and structured action items, plus an optional spoken recap.
+
+`Streamlit` `ElevenLabs STT/TTS` `OpenAI`
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 🗣️ [Voice Note Summarizer](https://github.com/adnan855570/Voice-Note-Summarizer-using-ElevenLabsApi)
+Record or upload a voice note and get a transcript, an AI summary, and an audio version of that summary to listen back to.
+
+`Gradio` `Hugging Face` `ElevenLabs`
+
+</td>
+<td width="50%" valign="top">
+
+### 🛡️ [Urdu Hate Speech Detection](https://github.com/adnan855570/Urdu-Hate-Speech-Detection-FYP)
+My final-year project: an NLP classifier for hate speech in Urdu text, served through a containerised Flask API.
+
+`NLP` `Flask` `Docker`
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 🕸️ [LangGraph Workflows](https://github.com/adnan855570/Langgraph)
+Stateful LLM workflows built as graphs with LangGraph, calling models through OpenRouter.
+
+`LangGraph` `OpenRouter`
+
+</td>
+<td width="50%" valign="top">
+
+### 📈 [Reddit Trend Monitor](https://github.com/adnan855570/reddit-trend-monitor)
+An n8n automation workflow that keeps watch on Reddit for trending topics.
+
+`n8n` `Automation`
+
+</td>
+</tr>
+</table>
+
+<details>
+<summary><b>🔬 ML foundations, computer vision & classic ML notebooks</b></summary>
+<br/>
+
+| Area | Repositories |
+|---|---|
+| Deep learning | [Deep-Learning](https://github.com/adnan855570/Deep-Learning) · [TensorFlow](https://github.com/adnan855570/TensorFlow) |
+| Machine learning | [Machine-Learning](https://github.com/adnan855570/Machine-Learning) · [Scikit-Learn-Practice](https://github.com/adnan855570/Scikit-Learn-Practice) · [Statistics for ML](https://github.com/adnan855570/Statistics-Cocepts-in-Machine-Learning) |
+| Data tooling | [NumPy](https://github.com/adnan855570/Numpy) · [Pandas](https://github.com/adnan855570/Pandas) · [Python](https://github.com/adnan855570/Python) |
+| Computer vision | [Face Detection API (Flask)](https://github.com/adnan855570/Face-Detection-flaskApi) · [Edge Detection of Face Images](https://github.com/adnan855570/Edge_Detection_of_Face_images) |
+| Applied ML | [Breast Cancer Detection (ANN)](https://github.com/adnan855570/Breast_Cancer_Detection_uisng_ANN) · [Heart Disease Prediction](https://github.com/adnan855570/Heart_Disease_Prediction) · [Twitter Airline Sentiment](https://github.com/adnan855570/Twitter_Airline_Sentiment) · [World Happiness Analysis](https://github.com/adnan855570/World-Happines-Project) |
+
+</details>
+
+<br/>
+
+## 🧰 Toolbox
+
+**AI / ML**
+
+<p>
+  <img src="https://skillicons.dev/icons?i=py,pytorch,tensorflow,sklearn,opencv,anaconda&theme=dark" alt="Python, PyTorch, TensorFlow, scikit-learn, OpenCV, Anaconda" />
+</p>
 
 ![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white)
-![LlamaIndex](https://img.shields.io/badge/LlamaIndex-7c3aed?style=flat-square&logoColor=white)
-![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=flat-square&logo=openai&logoColor=white)
-![HuggingFace](https://img.shields.io/badge/HuggingFace-FFD21F?style=flat-square&logo=huggingface&logoColor=black)
+![LangGraph](https://img.shields.io/badge/LangGraph-4F46E5?style=flat-square&logo=langgraph&logoColor=white)
+![LangSmith](https://img.shields.io/badge/LangSmith-F97316?style=flat-square&logoColor=white)
+![Hugging Face](https://img.shields.io/badge/Hugging_Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black)
+![OpenAI](https://img.shields.io/badge/OpenAI_API-412991?style=flat-square&logo=openai&logoColor=white)
+![OpenRouter](https://img.shields.io/badge/OpenRouter-6366F1?style=flat-square&logoColor=white)
+![Pinecone](https://img.shields.io/badge/Pinecone-000000?style=flat-square&logoColor=white)
+![ElevenLabs](https://img.shields.io/badge/ElevenLabs-111111?style=flat-square&logo=elevenlabs&logoColor=white)
+![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)
+![Gradio](https://img.shields.io/badge/Gradio-F97316?style=flat-square&logo=gradio&logoColor=white)
+![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white)
 
-</td>
-<td width="50%" valign="top">
+**Serving, infra & automation**
 
-### 👁️ Computer Vision
-> Object detection, segmentation, image classification & real-time vision pipelines at scale.
+<p>
+  <img src="https://skillicons.dev/icons?i=fastapi,flask,docker,redis,aws,gcp,linux,githubactions,git&theme=dark" alt="FastAPI, Flask, Docker, Redis, AWS, Google Cloud, Linux, GitHub Actions, Git" />
+</p>
 
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
-![YOLO](https://img.shields.io/badge/YOLO-00FFFF?style=flat-square&logoColor=black)
-![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white)
-![ViT](https://img.shields.io/badge/ViT-7c3aed?style=flat-square&logoColor=white)
+![n8n](https://img.shields.io/badge/n8n-EA4B71?style=flat-square&logo=n8n&logoColor=white)
+![Render](https://img.shields.io/badge/Render-46E3B7?style=flat-square&logo=render&logoColor=black)
 
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
+<details>
+<summary><b>🌐 Web & mobile — where I started</b></summary>
+<br/>
 
-### 💬 NLP & Text Intelligence
-> Transformers, embeddings, text classification, sentiment analysis & language pipelines.
+<img src="https://skillicons.dev/icons?i=nextjs,react,ts,nodejs,express,mongodb,postgres,tailwind,firebase&theme=dark" alt="Next.js, React, TypeScript, Node.js, Express, MongoDB, PostgreSQL, Tailwind, Firebase" />
 
-![Transformers](https://img.shields.io/badge/Transformers-FFD21F?style=flat-square&logo=huggingface&logoColor=black)
-![BERT](https://img.shields.io/badge/BERT-06b6d4?style=flat-square&logoColor=white)
-![spaCy](https://img.shields.io/badge/spaCy-09A3D5?style=flat-square&logo=spacy&logoColor=white)
-![GPT](https://img.shields.io/badge/GPT-412991?style=flat-square&logo=openai&logoColor=white)
-
-</td>
-<td width="50%" valign="top">
-
-### 🌐 Full Stack Web Development
-> Scalable web apps end-to-end — clean UIs, robust APIs, databases & cloud infrastructure.
-
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=next.js&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=node.js&logoColor=white)
-![Django](https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white)
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### 📱 Mobile App Development
-> Cross-platform mobile apps with React Native — iOS & Android from a single codebase.
-
-![React Native](https://img.shields.io/badge/React_Native-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![Expo](https://img.shields.io/badge/Expo-000020?style=flat-square&logo=expo&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black)
-
-</td>
-<td width="50%" valign="top">
-
-### ☁️ Cloud & DevOps
-> AWS, GCP, Docker & Kubernetes for scalable, cloud-native ML and web deployment.
-
-![AWS](https://img.shields.io/badge/AWS-FF9900?style=flat-square&logo=amazon-aws&logoColor=white)
-![Google Cloud](https://img.shields.io/badge/GCP-4285F4?style=flat-square&logo=google-cloud&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![Kubernetes](https://img.shields.io/badge/K8s-326CE5?style=flat-square&logo=kubernetes&logoColor=white)
-
-</td>
-</tr>
-</table>
-
----
-
-## `02 //` 🛠️ Tech Stack
-
-<details open>
-<summary><b>🤖 AI / Machine Learning</b></summary>
-<br>
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
-![Keras](https://img.shields.io/badge/Keras-D00000?style=for-the-badge&logo=keras&logoColor=white)
-![Scikit-learn](https://img.shields.io/badge/Scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
-![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white)
-![HuggingFace](https://img.shields.io/badge/HuggingFace-FFD21F?style=for-the-badge&logo=huggingface&logoColor=black)
-![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)
+Still part of how I ship: every AI project above that has a UI or an API was built with this stack. Older web work includes [Global Dorm App](https://github.com/adnan855570/Global_Dorm_App), [E-commerce API](https://github.com/adnan855570/Ecommerce-api), [Miniwall API](https://github.com/adnan855570/Miniwall-Api) and [Angular Library App](https://github.com/adnan855570/Angular_App_Library).
 
 </details>
 
-<details open>
-<summary><b>🌐 Web & Backend</b></summary>
-<br>
+<br/>
 
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=next.js&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white)
-![Django](https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind-38BDF8?style=for-the-badge&logo=tailwindcss&logoColor=white)
+## 🛰️ Right now
 
-</details>
+- 🔨 **Building** retrieval systems with evaluation built in from day one
+- 🧪 **Exploring** deep agents, MCP and agent-to-agent (A2A) protocols
+- 🤖 **Running** always-on AI agents and n8n automations on self-hosted infrastructure
+- ✍️ **Writing** about AI engineering and infrastructure on Medium
 
-<details open>
-<summary><b>📱 Mobile Development</b></summary>
-<br>
-
-![React Native](https://img.shields.io/badge/React_Native-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Expo](https://img.shields.io/badge/Expo-000020?style=for-the-badge&logo=expo&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black)
-![Redux](https://img.shields.io/badge/Redux-764ABC?style=for-the-badge&logo=redux&logoColor=white)
-
-</details>
-
-<details open>
-<summary><b>☁️ Cloud & Infrastructure</b></summary>
-<br>
-
-![AWS](https://img.shields.io/badge/AWS-FF9900?style=for-the-badge&logo=amazon-aws&logoColor=white)
-![Google Cloud](https://img.shields.io/badge/GCP-4285F4?style=for-the-badge&logo=google-cloud&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-336791?style=for-the-badge&logo=postgresql&logoColor=white)
-![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white)
-
-</details>
-
----
-
-## `03 //` 🚀 Featured Projects
+<br/>
 
 <div align="center">
 
-| | Project | Description | Stack |
-|---|---------|-------------|-------|
-| 🗣️ | [**Urdu Hate Speech Detection · FYP**](https://github.com/adnan855570/Urdu-Hate-Speech-Detection-FYP) | NLP-powered hate speech classifier for Urdu text using transformers | `NLP` `Transformers` `JS` |
-| 🔬 | [**Breast Cancer Detection · ANN**](https://github.com/adnan855570/Breast_Cancer_Detection_uisng_ANN) | Medical image classification using Artificial Neural Networks | `Python` `ANN` `Jupyter` |
-| 🛒 | [**E-commerce API**](https://github.com/adnan855570/Ecommerce-api) | Full-featured RESTful e-commerce backend with auth & products | `Node.js` `Express` `MongoDB` |
-| 🖼️ | [**Face Edge Detection**](https://github.com/adnan855570/Edge_Detection_of_Face_images) | Computer vision pipeline for facial edge detection | `OpenCV` `Python` `CV` |
-| 📊 | [**React Admin Panel**](https://github.com/adnan855570/React_Admin_Panel) | Production-grade admin dashboard — deployed | `React` `JavaScript` |
-| 🔗 | [**Miniwall API**](https://github.com/adnan855570/Miniwall-Api) | RESTful mini social wall backend with full CRUD | `Node.js` `Express` `API` |
-
-</div>
-
----
-
-## `04 //` 💡 Current Focus
-
-<div align="center">
-
-### 🎯 What I'm Building Right Now
-
-</div>
-
-<table>
-<tr>
-<td width="50%" valign="top">
-
-**🤖 AI & Intelligent Systems**
-
-| Status | Project |
-|--------|---------|
-| 🟢 Active | Agentic AI systems with LLMs |
-| 🟢 Active | RAG pipelines for production |
-| 🟡 Building | Multi-modal AI applications |
-| 🟡 Building | GenAI-powered SaaS products |
-
-</td>
-<td width="50%" valign="top">
-
-**🌐 Web & Mobile**
-
-| Status | Project |
-|--------|---------|
-| 🟢 Active | React Native mobile apps |
-| 🟢 Active | Full stack Next.js platforms |
-| 🟡 Building | Cloud-native ML deployment |
-| 🟡 Building | Real-time API architectures |
-
-</td>
-</tr>
-</table>
-
-<div align="center">
-
-**📊 Skill Focus**
-
-| Skill | Level |
-|-------|-------|
-| AI & LLMs | `████████████████████` 96% |
-| NLP & Text AI | `████████████████████` 90% |
-| Web Dev (Full Stack) | `████████████████████` 92% |
-| Computer Vision | `███████████████████░` 88% |
-| Mobile (React Native) | `████████████████░░░░` 82% |
-| Cloud & DevOps | `███████████████░░░░░` 78% |
-
-</div>
-
----
-
-## `05 //` 📈 GitHub Stats
-
-<div align="center">
-
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=adnan855570&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=6366f1&icon_color=06b6d4&text_color=94a3b8&border_radius=12" />
-<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=adnan855570&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=6366f1&text_color=94a3b8&border_radius=12" />
+<img src="assets/footer.svg" width="100%" alt="Let's build AI you can actually trust" />
 
 <br/><br/>
 
-<img width="70%" src="https://github-readme-streak-stats.herokuapp.com/?user=adnan855570&theme=tokyonight&hide_border=true&background=0d1117&stroke=6366f1&ring=06b6d4&fire=a5b4fc&currStreakLabel=6366f1&border_radius=12" />
+<a href="mailto:adnan855570@gmail.com"><img src="https://img.shields.io/badge/Say_hello-8B5CF6?style=for-the-badge&logo=gmail&logoColor=white" alt="Email me" /></a>
+<a href="https://twitter.com/adnan855570"><img src="https://img.shields.io/badge/Follow-0D1224?style=for-the-badge&logo=x&logoColor=white" alt="Follow on X" /></a>
+<a href="https://github.com/adnan855570?tab=repositories"><img src="https://img.shields.io/badge/All_repositories-22D3EE?style=for-the-badge&logo=github&logoColor=black" alt="All repositories" /></a>
 
-</div>
+<br/><br/>
 
----
-
-<div align="center">
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:051020,30:1a0a2e,70:0a1628,100:0d1117&height=130&section=footer&text=Let%27s+build+something+intelligent+together&fontSize=20&fontColor=a5b4fc&fontAlignY=55&animation=fadeIn" />
-
-[![Email](https://img.shields.io/badge/Email_Me-6366f1?style=for-the-badge&logo=gmail&logoColor=white)](mailto:adnan855570@gmail.com)
-[![Twitter](https://img.shields.io/badge/Follow_on_Twitter-7c3aed?style=for-the-badge&logo=twitter&logoColor=white)](https://twitter.com/adnan855570)
-[![GitHub](https://img.shields.io/badge/View_All_Projects-06b6d4?style=for-the-badge&logo=github&logoColor=white)](https://github.com/adnan855570?tab=repositories)
-
-*"I like building things that solve real problems — clean, scalable, and impactful."*
+<img src="https://komarev.com/ghpvc/?username=adnan855570&color=8B5CF6&style=flat-square&label=profile+views" alt="Profile views" />
 
 </div>
